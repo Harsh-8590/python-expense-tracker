@@ -1,0 +1,12 @@
+2026-11-03,Food,250,Lunch with friends
+2026-11-05,Travel,120,Auto to office
+2026-11-08,Bills,899,Mobile recharge
+2026-11-12,Shopping,1500,New shoes
+2026-11-18,Food,480,Dinner order
+2026-11-25,Other,200,Birthday gift
+2026-12-01,Bills,1350,Electricity bill
+2026-12-04,Travel,60,Metro ticket
+2026-12-09,Food,90,Tea and snacks
+2026-12-14,Shopping,799,T-shirt
+2026-12-17,mobile,2000,purchase Iphone
+2026-12-17,Mobile,2000.0,purchase Iphone
